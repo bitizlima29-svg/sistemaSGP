@@ -5,7 +5,7 @@ algoritmo "atividade19"
 // Autor(a)    : Nome do(a) aluno(a)
 // Data atual  : ${DATA_ATUAL}/${MES_ATUAL}/${ANO_ATUAL}
 var
-valordigitado:real
+valordigitado:inteiro
 soma:real
 
 teste: caractere
@@ -18,7 +18,7 @@ leia(valordigitado)
 enquanto (valordigitado)<> 0 faca
 soma<-soma+valordigitado
     escreval ("Total",soma)
-escreva("Digite o valor para a soma:")
+escreva("Digite o valor para a de soma:")
 leia(valordigitado)
 
 fimenquanto
